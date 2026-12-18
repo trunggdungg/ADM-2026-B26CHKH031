@@ -1,6 +1,6 @@
 # ADM-2026-B26CHKH031 — Lab 1: Spark local và khảo sát dữ liệu Bike Sharing
 
-Môn: Khai phá dữ liệu nâng cao | Sinh viên: [Họ tên] | MaHV: B26CHKH031 | GitHub: trunggdungg
+Môn: Khai phá dữ liệu nâng cao | Sinh viên:Lê Trung Dũng | MaHV: B26CHKH031 | GitHub: trunggdungg
 
 ## 1. Mục tiêu
 Thiết lập môi trường Spark chạy local (`local[2]`), chạy smoke test, thay đổi mã nguồn có kiểm chứng và khảo sát sơ bộ dữ liệu Bike Sharing (`hour.csv`). Không dùng cloud.
@@ -35,7 +35,7 @@ Lưu ý: nếu `pip install pyspark` lỗi build wheel, đặt `TEMP`/`TMP` sang
 
 ## 5. Kết quả chính
 - Smoke test: `local[2]`, 10.000 dòng, 5 nhóm × 2.000 dòng.
-- Thay đổi có kiểm chứng: 5 → 10 nhóm (10 × 1.000 dòng), sau đó khôi phục về 5 nhóm (xem lịch sử commit).
+- Thay đổi có kiểm chứng: 5 → 10 nhóm (10 × 1.000 dòng), sau đó khôi phục về 5 nhóm.
 - Khảo sát: 17.544 dòng, 17 cột; `cnt` trung bình 143,09, tối đa 388.
 - E1: `local[1]` median 0,609 s, `local[2]` median 0,348 s, speedup ≈ 1,75×.
 - E2: nhu cầu trung bình ngày làm việc cao nhất vào giờ 7–8 và 17–18 (≈ 257–259), thấp nhất ban đêm (≈ 71–75); đã đối chiếu độc lập bằng Python.
@@ -49,9 +49,9 @@ Lưu ý: nếu `pip install pyspark` lỗi build wheel, đặt `TEMP`/`TMP` sang
 `scripts/` mã nguồn · `data/PROVENANCE.md` nguồn dữ liệu · `reports/lab1/` báo cáo PDF, ảnh, JSON, biểu đồ · `requirements.txt` · `.gitignore`
 
 ## 8. Đóng góp và công cụ hỗ trợ
-- Mã Starter: `common.py`, `lab1_smoke.py` (giữ nguyên, trừ thay đổi `% 10` đã khôi phục).
+- Mã Starter: `common.py`, `lab1_smoke.py`.
 - Tự viết/chỉnh: [liệt kê, ví dụ: PROVENANCE.md cập nhật, kết quả E1/E2, báo cáo].
-- Có dùng AI (Claude) hỗ trợ hướng dẫn thao tác và soạn mã E1/E2; tôi đã chạy, kiểm tra kết quả và chịu trách nhiệm nội dung.
+- Có dùng AI hỗ trợ hướng dẫn thao tác và soạn mã E1/E2;đã chạy, kiểm tra kết quả và chịu trách nhiệm nội dung.
 
 ## 9. Tài liệu tham khảo
 1. Apache Spark 3.5.10: https://spark.apache.org/docs/3.5.10/
