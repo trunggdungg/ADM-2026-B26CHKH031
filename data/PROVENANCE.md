@@ -6,3 +6,14 @@ Muốn thay bằng dữ liệu thật: truy cập https://archive.ics.uci.edu/da
 Fanaee-T, H. (2013). Bike Sharing [Dataset]. UCI Machine Learning Repository. DOI: 10.24432/C5W894. License: CC BY 4.0.
 
 File `lake/scale_demo` là dữ liệu bản sao, chỉ để test khả năng xử lý chứ không phải 175.440 quan sát độc lập.
+
+
+## Cập nhật của sinh viên (Lab 1)
+
+- **Nguồn đã chọn:** phương án A, dữ liệu mô phỏng (synthetic) có sẵn trong gói Starter. Không thay bằng dữ liệu UCI.
+- **Nguồn gốc / giấy phép:** do giảng viên cung cấp trong gói `ADM_Local_Spark_Starter`, sinh bằng `scripts/generate_data.py` (seed 2026); dùng cho mục đích học tập trong học phần. Cấu trúc 17 cột tương tự UCI Bike Sharing (Fanaee-T, H., 2013, DOI 10.24432/C5W894, CC BY 4.0), chỉ dùng để tham chiếu cấu trúc.
+- **Ngày tạo / nhận:** tệp có sẵn trong Starter (thời gian sửa đổi 06/12/2026); sinh viên kiểm tra ngày 18/12/2026.
+- **Số dòng, số cột:** 17.544 dòng dữ liệu (17.545 dòng kể cả tiêu đề), 17 cột; dung lượng 1.260.317 byte.
+- **Đường dẫn:** `data/raw/hour.csv`.
+- **Thay đổi đã thực hiện:** không chỉnh sửa dữ liệu, chưa làm sạch. Chỉ đọc bằng Spark (`inferSchema`) trong `scripts/lab1_explore.py` để khảo sát.
+- **Lưu ý:** dữ liệu mô phỏng, không suy rộng kết quả thành kết luận về hành vi người dùng thật.
