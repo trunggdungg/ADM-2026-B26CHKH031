@@ -1,0 +1,48 @@
+{
+  "rows": 40000000,
+  "shuffle_partitions": 4,
+  "rounds": 2,
+  "configs": {
+    "local[1]": {
+      "runs_s": [
+        0.655,
+        0.618,
+        0.601,
+        0.589,
+        0.583,
+        0.672,
+        0.629,
+        0.614,
+        0.603,
+        0.601
+      ],
+      "median_s": 0.609,
+      "min_s": 0.583,
+      "max_s": 0.672,
+      "input_partitions": 8,
+      "mean_system_cpu_pct": 7.9,
+      "mean_ram_used_gb": 16.3
+    },
+    "local[2]": {
+      "runs_s": [
+        0.383,
+        0.353,
+        0.346,
+        0.333,
+        0.324,
+        0.384,
+        0.354,
+        0.344,
+        0.351,
+        0.332
+      ],
+      "median_s": 0.348,
+      "min_s": 0.324,
+      "max_s": 0.384,
+      "input_partitions": 8,
+      "mean_system_cpu_pct": 12.1,
+      "mean_ram_used_gb": 16.5
+    }
+  },
+  "speedup_local2_vs_local1": 1.75
+}
